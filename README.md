@@ -3,7 +3,7 @@
 # ¡Hola! Soy Ulises
 
 ### 🚀 Sobre mí
--  Actualmente estoy estudiando una licenciatura en informatica
+-  Actualmente estoy estudiando una licenciatura en informatica y desarrollo de software
 -  Estoy aprendiendo distintas tecnologias 
 
 ### 🛠 Tecnologías
